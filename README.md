@@ -98,13 +98,9 @@ Properties with longest and shortest days on market
 
 Filtering properties based on SqFt, bedrooms, or features
 
-<table>
-  <tr>
-    <td><img src="https://raw.githubusercontent.com/shamsurr233-hash/real_estate_business_behaviour_analysis/7232f02a415cbb260b8230fb9736e52bd7ad4ea2/Images/Untitled%20design%20(9).png" width="400"></td>
-
-    <td><img src="https://raw.githubusercontent.com/shamsurr233-hash/real_estate_business_behaviour_analysis/7232f02a415cbb260b8230fb9736e52bd7ad4ea2/Images/Untitled%20design%20(10).png" width="400"></td>
-  </tr>
-</table>
+| Image 1 | Image 2 |
+|--------|---------|
+| ![img1](https://raw.githubusercontent.com/shamsurr233-hash/real_estate_business_behaviour_analysis/7232f02a415cbb260b8230fb9736e52bd7ad4ea2/Images/Untitled%20design%20(9).png) | ![img2](https://raw.githubusercontent.com/shamsurr233-hash/real_estate_business_behaviour_analysis/7232f02a415cbb260b8230fb9736e52bd7ad4ea2/Images/Untitled%20design%20(10).png) |
 
 
 6. Tools & Technologies Used
