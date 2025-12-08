@@ -129,7 +129,6 @@ GitHub for version control
 
 7. Key Insights (Add Screenshots Here)
 
-📌 Example insights you may include:
 
 Cities with highest property prices
 
@@ -141,7 +140,7 @@ Days on market distribution
 
 Correlation between features
 
-(Add your images using <img width="400"> format.)
+
 
 8. Conclusion
 
@@ -149,6 +148,3 @@ This analysis provides valuable insights into real estate pricing trends, market
 The cleaned dataset ensures accuracy, and the integration of Python + SQL enables deeper, more reliable analysis for business decisions.
 
 
-
-✔️ Project Structure (folders: Images, Data, Notebooks, SQL)
-✔️ Installation (Python and MySQ
