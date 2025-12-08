@@ -100,9 +100,9 @@ Filtering properties based on SqFt, bedrooms, or features
 
 <table>
   <tr>
-    <td><img src="https://github.com/shamsurr233-hash/real_estate_business_behaviour_analysis/blob/7232f02a415cbb260b8230fb9736e52bd7ad4ea2/Images/Untitled%20design%20(9).png?raw=1" width="400"></td>
+    <td><img src="https://raw.githubusercontent.com/shamsurr233-hash/real_estate_business_behaviour_analysis/7232f02a415cbb260b8230fb9736e52bd7ad4ea2/Images/Untitled%20design%20(9).png" width="400"></td>
 
-    <td><img src="https://github.com/shamsurr233-hash/real_estate_business_behaviour_analysis/blob/7232f02a415cbb260b8230fb9736e52bd7ad4ea2/Images/Untitled%20design%20(10).png?raw=1" width="400"></td>
+    <td><img src="https://raw.githubusercontent.com/shamsurr233-hash/real_estate_business_behaviour_analysis/7232f02a415cbb260b8230fb9736e52bd7ad4ea2/Images/Untitled%20design%20(10).png" width="400"></td>
   </tr>
 </table>
 
