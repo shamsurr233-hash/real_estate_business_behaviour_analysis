@@ -85,6 +85,11 @@ Created a Correlation Heatmap for numerical columns
 
 Generated Price Distribution by Heating Type using Matplotlib
 
+| Image 1 | Image 2 |
+|--------|---------|
+| ![img1](https://raw.githubusercontent.com/shamsurr233-hash/real_estate_business_behaviour_analysis/8ecd8284a0e765d203f22eeae845124c20f4cb56/Images/python%201.png) | ![img2](https://raw.githubusercontent.com/shamsurr233-hash/real_estate_business_behaviour_analysis/8ecd8284a0e765d203f22eeae845124c20f4cb56/Images/python%202.png) |
+
+
 4. Database Integration (MySQL)
 
 Connected Python to MySQL
