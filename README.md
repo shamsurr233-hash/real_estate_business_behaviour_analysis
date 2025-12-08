@@ -17,7 +17,7 @@ By analyzing factors such as SqFt, Bedrooms, Bathrooms, Lot Size, Condition, and
 
 2. Dataset Summary
 
-Rows (after cleaning): 49,980
+Rows (after cleaning): 49,977
 
 Columns: 21
 
