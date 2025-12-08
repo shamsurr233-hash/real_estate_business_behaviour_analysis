@@ -127,14 +127,18 @@ Data Cleaning & Transformation
 
 GitHub for version control
 
-7. Key Insights (Add Screenshots Here)
+7. Key Insights
 
 
-Cities with highest property prices
+Some Cities with highest property prices.
 
-Most common property types
+Central heating House sold mostly.
 
-Effect of SqFt and bedrooms on price
+5% of house were sold with needs Renovation and those are in a good condition sold most.
+
+5 bedrooms Property have good selling Proportion.
+
+Effect of SqFt and bedrooms on price.
 
 Days on market distribution
 
@@ -143,8 +147,7 @@ Correlation between features
 
 
 8. Conclusion
-
-This analysis provides valuable insights into real estate pricing trends, market conditions, and location-based performance.
-The cleaned dataset ensures accuracy, and the integration of Python + SQL enables deeper, more reliable analysis for business decisions.
+This analysis gives a clear and easy understanding of real estate prices, market trends, and how location affects property performance.
+The cleaned dataset makes the results more accurate, and using both Python and SQL helps uncover deeper insights that support better business decisions.
 
 
